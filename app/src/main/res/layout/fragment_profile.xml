@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/gray_light">
+
+    <!-- Green header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/bg_header_gradient"
+        android:paddingTop="40dp"
+        android:paddingBottom="32dp">
+
+        <!-- Avatar circle -->
+        <TextView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:text="👤"
+            android:textSize="38sp"
+            android:gravity="center"
+            android:background="@drawable/bg_logo"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvProfileName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Name"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvProfileEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="email@example.com"
+            android:textColor="#CCffffff"
+            android:textSize="13sp"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+
+    <!-- Info cards -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:layout_marginTop="16dp"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Account"
+            android:textSize="11sp"
+            android:textColor="@color/gray"
+            android:letterSpacing="0.1"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="🔔  Notifications"
+            android:textSize="14sp"
+            android:textColor="@color/text_dark"
+            android:gravity="center_vertical" />
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#F0F0F0"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="🔒  Privacy &amp; Security"
+            android:textSize="14sp"
+            android:textColor="@color/text_dark"
+            android:gravity="center_vertical" />
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#F0F0F0"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="💱  Currency: PHP (₱)"
+            android:textSize="14sp"
+            android:textColor="@color/text_dark"
+            android:gravity="center_vertical" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Logout button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Log Out"
+        android:textSize="15sp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginBottom="32dp"
+        app:backgroundTint="#E53935" />
+
+</LinearLayout>

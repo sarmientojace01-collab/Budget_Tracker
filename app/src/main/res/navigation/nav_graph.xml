@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.budgettracker.ui.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/recentFragment"
+        android:name="com.example.budgettracker.ui.recent.RecentFragment"
+        android:label="History" />
+
+    <fragment
+        android:id="@+id/addExpenseFragment"
+        android:name="com.example.budgettracker.ui.add.AddExpenseFragment"
+        android:label="Add Expense" />
+
+    <fragment
+        android:id="@+id/overviewFragment"
+        android:name="com.example.budgettracker.ui.overview.OverviewFragment"
+        android:label="Overview" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.budgettracker.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+</navigation>
